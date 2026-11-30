@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3162,
+  "run_count": 3163,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2399,6 +2399,15 @@
       "price": 674.17,
       "is_crypto": false,
       "score": 2.629
+    },
+    {
+      "time": "2026-11-30 19:44 GMT",
+      "action": "SELL",
+      "symbol": "AMZN\u2194COST",
+      "amount": 0.0,
+      "price": 0.0,
+      "is_crypto": false,
+      "reason": "Pair exit: Kalman Z=0.15 within exit band: spread reverted"
     }
   ],
   "open_pairs": {
@@ -2411,16 +2420,6 @@
       "hedge_ratio": 1.5484,
       "entry_zscore": 4.025,
       "entry_date": "2026-11-27"
-    },
-    "AMZN_COST": {
-      "symbol_x": "AMZN",
-      "symbol_y": "COST",
-      "long_sym": "AMZN",
-      "short_sym": "COST",
-      "signal": "LONG_X_SHORT_Y",
-      "hedge_ratio": 4.0451,
-      "entry_zscore": 2.629,
-      "entry_date": "2026-11-27"
     }
   },
   "trailing_high": {
@@ -2429,12 +2428,13 @@
     "V": 431.05,
     "PEP": 144.835,
     "LTCUSD": 44.6,
-    "UNH": 352.49,
+    "UNH": 353.0701,
     "UNIUSD": 4.926108374,
     "COST": 1098.11,
     "BTCUSD": 61622.8,
     "DOTUSD": 0.692686821,
-    "LINKUSD": 9.59
+    "LINKUSD": 9.59,
+    "AMZN": 257.96
   },
   "strategy_pnl": {
     "mean_reversion": [
@@ -2476,7 +2476,7 @@
     ]
   },
   "sell_cooldowns": {},
-  "last_full_scan_date": "2026-11-27",
+  "last_full_scan_date": "2026-11-30",
   "position_strategies": {
     "V": {
       "mean_reversion": {

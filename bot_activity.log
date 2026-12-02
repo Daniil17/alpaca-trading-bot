@@ -95784,3 +95784,58 @@
 2026-12-02 16:36:39 | INFO     | Pairs cycle complete. Open pairs: 0
 2026-12-02 16:36:39 | INFO     | State saved (run #3169)
 2026-12-02 16:36:39 | INFO     | Cycle complete.
+2026-12-02 17:08:39 | INFO     | =======================================================
+2026-12-02 17:08:39 | INFO     |   TRADING BOT — Single Cycle
+2026-12-02 17:08:39 | INFO     |   2026-12-02 17:08:39 UTC
+2026-12-02 17:08:39 | INFO     |   Mode: PAPER
+2026-12-02 17:08:39 | INFO     | =======================================================
+2026-12-02 17:08:39 | INFO     | State loaded: peak=$101,273.36, run #3169, trades=255
+2026-12-02 17:08:39 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-02 17:08:39 | INFO     | Account mode verified: PAPER | Equity: $94,856.31
+2026-12-02 17:08:39 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-02 17:08:41 | INFO     | Processed Telegram commands
+2026-12-02 17:08:41 | INFO     | Portfolio: $94,857.57 | Cash: $65,952.15
+2026-12-02 17:08:42 | INFO     | Dynamic universe: 28/28 symbols selected (cutoff $7.6M daily dollar vol)
+2026-12-02 17:08:42 | INFO     | Pre-fetching bars for 28 symbols...
+2026-12-02 17:08:42 | INFO     | --- Phase 1: Checking exits ---
+2026-12-02 17:08:42 | INFO     | --- Phase 2: Scanning for opportunities ---
+2026-12-02 17:08:42 | INFO     | Buy scan already ran today — skipping (exits still managed)
+2026-12-02 17:08:42 | INFO     | --- Phase 3: Executing trades ---
+2026-12-02 17:08:42 | INFO     | 
+=======================================================
+2026-12-02 17:08:42 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-02 17:08:42 | INFO     | =======================================================
+2026-12-02 17:08:42 | INFO     | Crypto: 5 positions | $6,807.75 invested (7.2% of portfolio)
+2026-12-02 17:08:42 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-02 17:08:42 | ERROR    | Non-retryable error: {"message":"invalid symbol: BTCUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-02 17:08:42 | ERROR    | Non-retryable error: {"message":"invalid symbol: DOTUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-02 17:08:42 | ERROR    | Non-retryable error: {"message":"invalid symbol: LINKUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-02 17:08:42 | ERROR    | Non-retryable error: {"message":"invalid symbol: LTCUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-02 17:08:42 | ERROR    | Non-retryable error: {"message":"invalid symbol: UNIUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-02 17:08:42 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-02 17:08:42 | INFO     | Crypto: max positions reached (5) — skipping buys
+2026-12-02 17:08:42 | INFO     | 
+=======================================================
+2026-12-02 17:08:42 | INFO     |   PAIRS TRADING CYCLE (Statistical Arbitrage)
+2026-12-02 17:08:42 | INFO     | =======================================================
+2026-12-02 17:08:42 | INFO     | --- Pairs Phase 1: Checking exits ---
+2026-12-02 17:08:42 | INFO     | --- Pairs Phase 2: Scanning for pair signals ---
+2026-12-02 17:08:42 | INFO     | PAIR KO/PEP: signal=LONG_X_SHORT_Y Z=2.90
+2026-12-02 17:08:42 | INFO     | PAIR JPM/BAC: signal=EXIT Z=0.11
+2026-12-02 17:08:42 | INFO     | PAIR META/GOOGL: Z=0.56 — Kalman Z=0.56 — neutral band
+2026-12-02 17:08:42 | INFO     | PAIR V/MA: signal=EXIT Z=0.27
+2026-12-02 17:08:42 | INFO     | PAIR AMZN/COST: Z=-1.70 — Kalman Z=-1.70 — neutral band
+2026-12-02 17:08:42 | INFO     | PAIR JNJ/ABBV: Z=-0.79 — Kalman Z=-0.79 — neutral band
+2026-12-02 17:08:42 | INFO     | PAIRS TRADE: long KO ($3794.30) | short PEP ($3794.30) | Z=2.90 | hedge_ratio=1.472
+2026-12-02 17:08:42 | INFO     | BUY MARKET: KO | $3794.3
+2026-12-02 17:08:42 | ERROR    | Non-retryable error: {"available":"3.329809725","code":40310000,"existing_qty":"3.329809725","held_for_orders":"0","message":"insufficient qty available for order (requested: 26.490958598, available: 3.329809725)","symbol":"PEP"}
+2026-12-02 17:08:42 | WARNING  | PAIRS: one leg failed for KO_PEP — closing both
+2026-12-02 17:08:42 | ERROR    | Non-retryable error: {"code":40410000,"message":"position not found: KO"}
+2026-12-02 17:08:42 | INFO     | Pairs cycle complete. Open pairs: 0
+2026-12-02 17:08:42 | INFO     | State saved (run #3170)
+2026-12-02 17:08:42 | INFO     | Cycle complete.

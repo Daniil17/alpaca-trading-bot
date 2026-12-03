@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3171,
+  "run_count": 3172,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2435,26 +2435,62 @@
       "price": 0.0,
       "is_crypto": false,
       "reason": "Pair exit: Kalman Z=0.27 within exit band: spread reverted"
+    },
+    {
+      "time": "2026-12-03 15:39 GMT",
+      "action": "SELL",
+      "symbol": "CRM",
+      "amount": 4095.73,
+      "price": 174.4841,
+      "is_crypto": false,
+      "pnl": -436.04,
+      "reason": "HARD STOP-LOSS: -9.6%"
+    },
+    {
+      "time": "2026-12-03 15:39 GMT",
+      "action": "BUY",
+      "symbol": "HD",
+      "amount": 6888.75,
+      "price": 355.49,
+      "is_crypto": false,
+      "score": 0.367
+    },
+    {
+      "time": "2026-12-03 15:40 GMT",
+      "action": "BUY",
+      "symbol": "MA",
+      "amount": 8181.03,
+      "price": 658.43,
+      "is_crypto": false,
+      "score": 0.361
+    },
+    {
+      "time": "2026-12-03 15:40 GMT",
+      "action": "BUY",
+      "symbol": "V",
+      "amount": 8589.75,
+      "price": 431.07,
+      "is_crypto": false,
+      "score": 0.289
     }
   ],
   "open_pairs": {},
   "trailing_high": {
-    "PG": 174.03,
+    "PG": 174.205,
     "PEP": 144.835,
     "LTCUSD": 44.6,
-    "UNH": 360.1,
+    "UNH": 366.14,
     "UNIUSD": 4.926108374,
     "BTCUSD": 61622.8,
     "DOTUSD": 0.692686821,
-    "LINKUSD": 9.59,
-    "CRM": 195.665,
-    "KO": 95.46
+    "LINKUSD": 9.59
   },
   "strategy_pnl": {
     "mean_reversion": [
       16.339000000000002,
       -0.055,
-      -7.936
+      -7.936,
+      -9.622
     ],
     "momentum": [
       -5.2139999999999995,
@@ -2489,22 +2525,24 @@
       -6.252000000000001
     ]
   },
-  "sell_cooldowns": {},
-  "last_full_scan_date": "2026-12-02",
+  "sell_cooldowns": {
+    "CRM": 1796312372.834229
+  },
+  "last_full_scan_date": "2026-12-03",
   "position_strategies": {
     "V": {
       "mean_reversion": {
-        "score": -0.304,
-        "rsi": 76.2,
-        "bb_position": 0.894,
-        "reason": "RSI overbought (76) | Price near upper band"
+        "score": -0.2,
+        "rsi": 63.3,
+        "bb_position": 0.786,
+        "reason": "Price near upper band"
       },
       "momentum": {
-        "score": 0.475,
-        "adx": 30.9,
-        "ema_fast": 393.7,
-        "ema_slow": 383.85,
-        "reason": "Uptrend (EMA spread 2.6%) | Strong trend (ADX 31)"
+        "score": 0.661,
+        "adx": 38.2,
+        "ema_fast": 415.85,
+        "ema_slow": 403.89,
+        "reason": "Uptrend (EMA spread 3.0%) | Strong trend (ADX 38)"
       },
       "news_sentiment": {
         "score": 0,
@@ -2512,10 +2550,10 @@
         "sentiment": 0.0
       },
       "volume_flow": {
-        "score": 0.927,
-        "vpt_slope": 0.4633,
-        "vol_ratio": 0.93,
-        "reason": "VPT rising (accumulation, slope 0.463)"
+        "score": 0.781,
+        "vpt_slope": 0.3905,
+        "vol_ratio": 1.25,
+        "reason": "VPT rising (accumulation, slope 0.391)"
       }
     },
     "ABBV": {
@@ -2626,17 +2664,17 @@
     },
     "MA": {
       "mean_reversion": {
-        "score": -0.304,
-        "rsi": 76.3,
-        "bb_position": 0.877,
-        "reason": "RSI overbought (76) | Price near upper band"
+        "score": -0.2,
+        "rsi": 63.9,
+        "bb_position": 0.801,
+        "reason": "Price near upper band"
       },
       "momentum": {
-        "score": 0.462,
-        "adx": 31.2,
-        "ema_fast": 602.91,
-        "ema_slow": 588.94,
-        "reason": "Uptrend (EMA spread 2.4%) | Strong trend (ADX 31)"
+        "score": 0.721,
+        "adx": 41.1,
+        "ema_fast": 640.17,
+        "ema_slow": 620.69,
+        "reason": "Uptrend (EMA spread 3.1%) | Strong trend (ADX 41)"
       },
       "news_sentiment": {
         "score": 0,
@@ -2644,10 +2682,10 @@
         "sentiment": 0.0
       },
       "volume_flow": {
-        "score": 0.828,
-        "vpt_slope": 0.414,
+        "score": 1.0,
+        "vpt_slope": 0.6478,
         "vol_ratio": 0.92,
-        "reason": "VPT rising (accumulation, slope 0.414)"
+        "reason": "VPT rising (accumulation, slope 0.648)"
       }
     },
     "PEP": {
@@ -2728,32 +2766,30 @@
         "reason": "VPT rising (accumulation, slope 0.689) | High volume (1.5x avg)"
       }
     },
-    "CRM": {
+    "HD": {
       "mean_reversion": {
-        "score": 0.5,
-        "rsi": 39.2,
-        "bb_position": 0.088,
-        "reason": "Price at lower Bollinger Band"
+        "score": -0.2,
+        "rsi": 64.2,
+        "bb_position": 0.812,
+        "reason": "Price near upper band"
       },
       "momentum": {
-        "score": -0.151,
-        "adx": 18.2,
-        "ema_fast": 231.71,
-        "ema_slow": 234.08,
-        "reason": "Downtrend (EMA spread 1.0%) | Weak trend (ADX 18)"
+        "score": 0.762,
+        "adx": 43.1,
+        "ema_fast": 333.19,
+        "ema_slow": 321.82,
+        "reason": "Uptrend (EMA spread 3.5%) | Strong trend (ADX 43)"
       },
       "news_sentiment": {
-        "score": 0.4,
-        "rsi": 39.2,
-        "recent_max_rsi": 60.8,
-        "sentiment": 1.0,
-        "reason": "Positive news + low RSI (39) | Sentiment: 1.00"
+        "score": 0,
+        "reason": "No positive news sentiment",
+        "sentiment": 0.0
       },
       "volume_flow": {
-        "score": 0.0,
-        "vpt_slope": -0.001,
-        "vol_ratio": 1.12,
-        "reason": "VPT flat (-0.001)"
+        "score": 1.0,
+        "vpt_slope": 4.2222,
+        "vol_ratio": 1.16,
+        "reason": "VPT rising (accumulation, slope 4.222)"
       }
     }
   }

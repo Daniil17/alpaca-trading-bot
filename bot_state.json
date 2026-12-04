@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3179,
+  "run_count": 3180,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2510,6 +2510,44 @@
       "price": 6.0234,
       "is_crypto": true,
       "score": 0.37
+    },
+    {
+      "time": "2026-12-04 21:23 GMT",
+      "action": "SELL",
+      "symbol": "LINKUSD",
+      "amount": 1189.11,
+      "price": 8.17086,
+      "is_crypto": true,
+      "pnl": -197.61,
+      "reason": "HARD STOP -14.2%"
+    },
+    {
+      "time": "2026-12-04 21:23 GMT",
+      "action": "SELL",
+      "symbol": "UNIUSD",
+      "amount": 1185.56,
+      "price": 4.06278,
+      "is_crypto": true,
+      "pnl": -179.52,
+      "reason": "HARD STOP -13.2%"
+    },
+    {
+      "time": "2026-12-04 21:23 GMT",
+      "action": "BUY",
+      "symbol": "SOL/USD",
+      "amount": 1406.25,
+      "price": 61.3615,
+      "is_crypto": true,
+      "score": 0.303
+    },
+    {
+      "time": "2026-12-04 21:23 GMT",
+      "action": "BUY",
+      "symbol": "AAVE/USD",
+      "amount": 1406.25,
+      "price": 85.6413,
+      "is_crypto": true,
+      "score": 0.287
     }
   ],
   "open_pairs": {},
@@ -2518,8 +2556,6 @@
     "PEP": 144.835,
     "LTCUSD": 44.6,
     "UNH": 366.14,
-    "UNIUSD": 4.926108374,
-    "LINKUSD": 9.59,
     "HD": 354.52,
     "MA": 666.28,
     "V": 430.09,
@@ -2569,7 +2605,9 @@
   "sell_cooldowns": {
     "CRM": 1796312372.834229,
     "BTCUSD": 1796331221.6204033,
-    "DOTUSD": 1796374001.3176806
+    "DOTUSD": 1796374001.3176806,
+    "LINKUSD": 1796419400.3681087,
+    "UNIUSD": 1796419400.4492269
   },
   "last_full_scan_date": "2026-12-03",
   "position_strategies": {

@@ -96233,3 +96233,42 @@
 2026-12-04 13:23:17 | INFO     | Crypto: max positions reached (5) — skipping buys
 2026-12-04 13:23:17 | INFO     | State saved (run #3179)
 2026-12-04 13:23:17 | INFO     | Cycle complete.
+2026-12-04 21:23:16 | INFO     | =======================================================
+2026-12-04 21:23:16 | INFO     |   TRADING BOT — Single Cycle
+2026-12-04 21:23:16 | INFO     |   2026-12-04 21:23:16 UTC
+2026-12-04 21:23:16 | INFO     |   Mode: PAPER
+2026-12-04 21:23:16 | INFO     | =======================================================
+2026-12-04 21:23:16 | INFO     | State loaded: peak=$101,273.36, run #3179, trades=263
+2026-12-04 21:23:16 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-04 21:23:17 | INFO     | Account mode verified: PAPER | Equity: $93,749.70
+2026-12-04 21:23:17 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-04 21:23:19 | INFO     | Processed Telegram commands
+2026-12-04 21:23:20 | INFO     | Market closed — skipping stock/pairs cycle (crypto will still run)
+2026-12-04 21:23:20 | INFO     | Portfolio: $93,749.70 | Cash: $45,978.08
+2026-12-04 21:23:20 | INFO     | 
+=======================================================
+2026-12-04 21:23:20 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-04 21:23:20 | INFO     | =======================================================
+2026-12-04 21:23:20 | INFO     | Crypto: 5 positions | $6,253.42 invested (6.7% of portfolio)
+2026-12-04 21:23:20 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-04 21:23:20 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-04 21:23:20 | ERROR    | Non-retryable error: {"message":"invalid symbol: BCHUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-04 21:23:20 | INFO     | CRYPTO EXIT: LINKUSD — HARD STOP -14.2%
+2026-12-04 21:23:20 | INFO     | CLOSED CRYPTO POSITION: LINKUSD
+2026-12-04 21:23:20 | ERROR    | Non-retryable error: {"message":"invalid symbol: LTCUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-04 21:23:20 | INFO     | CRYPTO EXIT: UNIUSD — HARD STOP -13.2%
+2026-12-04 21:23:20 | INFO     | CLOSED CRYPTO POSITION: UNIUSD
+2026-12-04 21:23:20 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-04 21:23:21 | INFO     | News scan: 58 articles, 0 stocks with sentiment
+2026-12-04 21:23:22 | INFO     | Crypto buy candidates: SOL/USD (0.303), AAVE/USD (0.287), SHIB/USD (0.279), XRP/USD (0.258)
+2026-12-04 21:23:22 | INFO     | --- Crypto Phase 3: Executing crypto trades ---
+2026-12-04 21:23:22 | INFO     | CRYPTO BUY: SOL/USD | $1406.25 @ ~$61.3615 | Score: 0.303 | Regime: bull
+2026-12-04 21:23:22 | INFO     | BUY CRYPTO: SOL/USD | $1406.25
+2026-12-04 21:23:23 | INFO     | CRYPTO BUY: AAVE/USD | $1406.25 @ ~$85.6413 | Score: 0.287 | Regime: bull
+2026-12-04 21:23:23 | INFO     | BUY CRYPTO: AAVE/USD | $1406.25
+2026-12-04 21:23:23 | INFO     | Crypto cycle complete. Positions: 5, Invested: $6,691.25
+2026-12-04 21:23:23 | INFO     | State saved (run #3180)
+2026-12-04 21:23:23 | INFO     | Cycle complete.

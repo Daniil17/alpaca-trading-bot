@@ -96100,3 +96100,40 @@
 2026-12-03 23:59:18 | INFO     | Crypto: max positions reached (5) — skipping buys
 2026-12-03 23:59:18 | INFO     | State saved (run #3175)
 2026-12-03 23:59:18 | INFO     | Cycle complete.
+2026-12-04 08:46:37 | INFO     | =======================================================
+2026-12-04 08:46:37 | INFO     |   TRADING BOT — Single Cycle
+2026-12-04 08:46:37 | INFO     |   2026-12-04 08:46:37 UTC
+2026-12-04 08:46:37 | INFO     |   Mode: PAPER
+2026-12-04 08:46:37 | INFO     | =======================================================
+2026-12-04 08:46:37 | INFO     | State loaded: peak=$101,273.36, run #3175, trades=261
+2026-12-04 08:46:37 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-04 08:46:37 | INFO     | Account mode verified: PAPER | Equity: $94,206.69
+2026-12-04 08:46:38 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-04 08:46:40 | INFO     | Processed Telegram commands
+2026-12-04 08:46:40 | INFO     | Market closed — skipping stock/pairs cycle (crypto will still run)
+2026-12-04 08:46:40 | INFO     | Portfolio: $94,206.69 | Cash: $46,169.83
+2026-12-04 08:46:40 | INFO     | 
+=======================================================
+2026-12-04 08:46:40 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-04 08:46:40 | INFO     | =======================================================
+2026-12-04 08:46:40 | INFO     | Crypto: 5 positions | $6,279.82 invested (6.7% of portfolio)
+2026-12-04 08:46:40 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-04 08:46:41 | ERROR    | Non-retryable error: {"message":"invalid symbol: BCHUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-04 08:46:41 | INFO     | CRYPTO EXIT: DOTUSD — HARD STOP -13.9%
+2026-12-04 08:46:41 | INFO     | CLOSED CRYPTO POSITION: DOTUSD
+2026-12-04 08:46:41 | ERROR    | Non-retryable error: {"message":"invalid symbol: LINKUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-04 08:46:41 | ERROR    | Non-retryable error: {"message":"invalid symbol: LTCUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-04 08:46:41 | ERROR    | Non-retryable error: {"message":"invalid symbol: UNIUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-04 08:46:41 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-04 08:46:42 | INFO     | News scan: 58 articles, 0 stocks with sentiment
+2026-12-04 08:46:43 | INFO     | Crypto buy candidates: AVAX/USD (0.370), SOL/USD (0.303), AAVE/USD (0.287), SHIB/USD (0.279), XRP/USD (0.258)
+2026-12-04 08:46:43 | INFO     | --- Crypto Phase 3: Executing crypto trades ---
+2026-12-04 08:46:43 | INFO     | CRYPTO BUY: AVAX/USD | $1413.10 @ ~$6.0234 | Score: 0.370 | Regime: bull
+2026-12-04 08:46:43 | INFO     | BUY CRYPTO: AVAX/USD | $1413.10
+2026-12-04 08:46:43 | INFO     | Crypto cycle complete. Positions: 5, Invested: $6,495.09
+2026-12-04 08:46:43 | INFO     | State saved (run #3176)
+2026-12-04 08:46:43 | INFO     | Cycle complete.

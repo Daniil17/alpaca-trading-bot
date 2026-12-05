@@ -96365,3 +96365,34 @@
 2026-12-05 05:46:21 | INFO     | Crypto cycle complete. Positions: 2, Invested: $2,515.86
 2026-12-05 05:46:21 | INFO     | State saved (run #3183)
 2026-12-05 05:46:21 | INFO     | Cycle complete.
+2026-12-05 15:05:24 | INFO     | =======================================================
+2026-12-05 15:05:24 | INFO     |   TRADING BOT — Single Cycle
+2026-12-05 15:05:24 | INFO     |   2026-12-05 15:05:24 UTC
+2026-12-05 15:05:24 | INFO     |   Mode: PAPER
+2026-12-05 15:05:24 | INFO     | =======================================================
+2026-12-05 15:05:24 | INFO     | State loaded: peak=$101,273.36, run #3183, trades=270
+2026-12-05 15:05:24 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-05 15:05:24 | INFO     | Account mode verified: PAPER | Equity: $92,995.12
+2026-12-05 15:05:24 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-05 15:05:27 | INFO     | Processed Telegram commands
+2026-12-05 15:05:27 | INFO     | Market closed — skipping stock/pairs cycle (crypto will still run)
+2026-12-05 15:05:27 | INFO     | Portfolio: $92,995.12 | Cash: $48,986.10
+2026-12-05 15:05:27 | INFO     | 
+=======================================================
+2026-12-05 15:05:27 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-05 15:05:27 | INFO     | =======================================================
+2026-12-05 15:05:27 | INFO     | Crypto: 2 positions | $2,456.77 invested (2.6% of portfolio)
+2026-12-05 15:05:27 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-05 15:05:27 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-05 15:05:27 | ERROR    | Non-retryable error: {"message":"invalid symbol: SOLUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-05 15:05:27 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-05 15:05:29 | INFO     | News scan: 60 articles, 0 stocks with sentiment
+2026-12-05 15:05:29 | INFO     | Crypto buy candidates: DOT/USD (0.259)
+2026-12-05 15:05:29 | INFO     | --- Crypto Phase 3: Executing crypto trades ---
+2026-12-05 15:05:30 | INFO     | CRYPTO BUY: DOT/USD | $1394.93 @ ~$0.483325 | Score: 0.259 | Regime: bull
+2026-12-05 15:05:30 | INFO     | BUY CRYPTO: DOT/USD | $1394.93
+2026-12-05 15:05:30 | INFO     | Crypto cycle complete. Positions: 3, Invested: $3,851.70
+2026-12-05 15:05:30 | INFO     | State saved (run #3184)
+2026-12-05 15:05:30 | INFO     | Cycle complete.

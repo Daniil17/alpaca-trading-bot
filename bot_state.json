@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3180,
+  "run_count": 3181,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2548,19 +2548,48 @@
       "price": 85.6413,
       "is_crypto": true,
       "score": 0.287
+    },
+    {
+      "time": "2026-12-05 02:47 GMT",
+      "action": "SELL",
+      "symbol": "AAVEUSD",
+      "amount": 1207.85,
+      "price": 75.3098,
+      "is_crypto": true,
+      "pnl": -168.11,
+      "reason": "HARD STOP -12.2%"
+    },
+    {
+      "time": "2026-12-05 02:47 GMT",
+      "action": "SELL",
+      "symbol": "BCHUSD",
+      "amount": 1120.53,
+      "price": 166.16,
+      "is_crypto": true,
+      "pnl": -257.2,
+      "reason": "HARD STOP -18.7%"
+    },
+    {
+      "time": "2026-12-05 02:47 GMT",
+      "action": "SELL",
+      "symbol": "LTCUSD",
+      "amount": 1089.28,
+      "price": 33.236,
+      "is_crypto": true,
+      "pnl": -275.11,
+      "reason": "HARD STOP -20.2%"
     }
   ],
   "open_pairs": {},
   "trailing_high": {
     "PG": 175.17,
     "PEP": 144.835,
-    "LTCUSD": 44.6,
     "UNH": 366.14,
     "HD": 354.52,
     "MA": 666.28,
     "V": 430.09,
-    "BCHUSD": 207.6,
-    "AVAXUSD": 6.1302
+    "AVAXUSD": 6.1302,
+    "SOLUSD": 61.401929984
   },
   "strategy_pnl": {
     "mean_reversion": [
@@ -2607,7 +2636,10 @@
     "BTCUSD": 1796331221.6204033,
     "DOTUSD": 1796374001.3176806,
     "LINKUSD": 1796419400.3681087,
-    "UNIUSD": 1796419400.4492269
+    "UNIUSD": 1796419400.4492269,
+    "AAVEUSD": 1796438852.071923,
+    "BCHUSD": 1796438852.343905,
+    "LTCUSD": 1796438852.4127812
   },
   "last_full_scan_date": "2026-12-03",
   "position_strategies": {

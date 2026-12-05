@@ -96272,3 +96272,38 @@
 2026-12-04 21:23:23 | INFO     | Crypto cycle complete. Positions: 5, Invested: $6,691.25
 2026-12-04 21:23:23 | INFO     | State saved (run #3180)
 2026-12-04 21:23:23 | INFO     | Cycle complete.
+2026-12-05 02:47:28 | INFO     | =======================================================
+2026-12-05 02:47:28 | INFO     |   TRADING BOT — Single Cycle
+2026-12-05 02:47:28 | INFO     |   2026-12-05 02:47:28 UTC
+2026-12-05 02:47:28 | INFO     |   Mode: PAPER
+2026-12-05 02:47:28 | INFO     | =======================================================
+2026-12-05 02:47:28 | INFO     | State loaded: peak=$101,273.36, run #3180, trades=267
+2026-12-05 02:47:28 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-05 02:47:28 | INFO     | Account mode verified: PAPER | Equity: $93,061.38
+2026-12-05 02:47:29 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-05 02:47:31 | INFO     | Processed Telegram commands
+2026-12-05 02:47:31 | INFO     | Market closed — skipping stock/pairs cycle (crypto will still run)
+2026-12-05 02:47:31 | INFO     | Portfolio: $93,061.38 | Cash: $45,573.41
+2026-12-05 02:47:31 | INFO     | 
+=======================================================
+2026-12-05 02:47:31 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-05 02:47:31 | INFO     | =======================================================
+2026-12-05 02:47:32 | INFO     | Crypto: 5 positions | $5,877.89 invested (6.3% of portfolio)
+2026-12-05 02:47:32 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-05 02:47:32 | INFO     | CRYPTO EXIT: AAVEUSD — HARD STOP -12.2%
+2026-12-05 02:47:32 | INFO     | CLOSED CRYPTO POSITION: AAVEUSD
+2026-12-05 02:47:32 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-05 02:47:32 | INFO     | CRYPTO EXIT: BCHUSD — HARD STOP -18.7%
+2026-12-05 02:47:32 | INFO     | CLOSED CRYPTO POSITION: BCHUSD
+2026-12-05 02:47:32 | INFO     | CRYPTO EXIT: LTCUSD — HARD STOP -20.2%
+2026-12-05 02:47:32 | INFO     | CLOSED CRYPTO POSITION: LTCUSD
+2026-12-05 02:47:32 | ERROR    | Non-retryable error: {"message":"invalid symbol: SOLUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-05 02:47:32 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-05 02:47:33 | INFO     | News scan: 60 articles, 0 stocks with sentiment
+2026-12-05 02:47:34 | INFO     | No crypto buy signals this cycle
+2026-12-05 02:47:34 | INFO     | --- Crypto Phase 3: Executing crypto trades ---
+2026-12-05 02:47:34 | INFO     | Crypto cycle complete. Positions: 2, Invested: $2,460.23
+2026-12-05 02:47:34 | INFO     | State saved (run #3181)
+2026-12-05 02:47:34 | INFO     | Cycle complete.

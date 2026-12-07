@@ -96591,3 +96591,58 @@
 2026-12-07 06:34:25 | INFO     | Crypto: max positions reached (5) — skipping buys
 2026-12-07 06:34:25 | INFO     | State saved (run #3190)
 2026-12-07 06:34:25 | INFO     | Cycle complete.
+2026-12-07 20:14:20 | INFO     | =======================================================
+2026-12-07 20:14:20 | INFO     |   TRADING BOT — Single Cycle
+2026-12-07 20:14:20 | INFO     |   2026-12-07 20:14:20 UTC
+2026-12-07 20:14:20 | INFO     |   Mode: PAPER
+2026-12-07 20:14:20 | INFO     | =======================================================
+2026-12-07 20:14:20 | INFO     | State loaded: peak=$101,273.36, run #3190, trades=273
+2026-12-07 20:14:20 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-07 20:14:20 | INFO     | Account mode verified: PAPER | Equity: $93,365.65
+2026-12-07 20:14:21 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-07 20:14:23 | INFO     | Processed Telegram commands
+2026-12-07 20:14:23 | INFO     | Portfolio: $93,369.61 | Cash: $44,869.92
+2026-12-07 20:14:24 | INFO     | Dynamic universe: 28/28 symbols selected (cutoff $18.9M daily dollar vol)
+2026-12-07 20:14:24 | INFO     | Pre-fetching bars for 28 symbols...
+2026-12-07 20:14:26 | INFO     | --- Phase 1: Checking exits ---
+2026-12-07 20:14:26 | INFO     | --- Phase 2: Scanning for opportunities ---
+2026-12-07 20:14:27 | INFO     | News scan: 57 articles, 6 stocks with sentiment
+2026-12-07 20:14:27 | INFO     | Buy candidates: COST (0.317), WMT (0.298), MCD (0.295), DIS (0.278)
+2026-12-07 20:14:27 | INFO     | --- Phase 3: Executing trades ---
+2026-12-07 20:14:27 | INFO     | BLOCKED: COST — Max 3 positions in Consumer sector
+2026-12-07 20:14:27 | INFO     | BLOCKED: WMT — Max 3 positions in Consumer sector
+2026-12-07 20:14:27 | INFO     | BLOCKED: MCD — Max 3 positions in Consumer sector
+2026-12-07 20:14:27 | INFO     | BLOCKED: DIS — Max 3 positions in Consumer sector
+2026-12-07 20:14:27 | INFO     | 
+=======================================================
+2026-12-07 20:14:27 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-07 20:14:27 | INFO     | =======================================================
+2026-12-07 20:14:27 | INFO     | Crypto: 5 positions | $6,931.30 invested (7.4% of portfolio)
+2026-12-07 20:14:27 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-07 20:14:28 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-07 20:14:28 | ERROR    | Non-retryable error: {"message":"invalid symbol: DOTUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-07 20:14:28 | ERROR    | Non-retryable error: {"message":"invalid symbol: LINKUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-07 20:14:28 | ERROR    | Non-retryable error: {"message":"invalid symbol: SOLUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-07 20:14:28 | ERROR    | Non-retryable error: {"message":"invalid symbol: UNIUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-07 20:14:28 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-07 20:14:28 | INFO     | Crypto: max positions reached (5) — skipping buys
+2026-12-07 20:14:28 | INFO     | 
+=======================================================
+2026-12-07 20:14:28 | INFO     |   PAIRS TRADING CYCLE (Statistical Arbitrage)
+2026-12-07 20:14:28 | INFO     | =======================================================
+2026-12-07 20:14:28 | INFO     | --- Pairs Phase 1: Checking exits ---
+2026-12-07 20:14:28 | INFO     | --- Pairs Phase 2: Scanning for pair signals ---
+2026-12-07 20:14:28 | INFO     | PAIR KO/PEP: signal=EXIT Z=0.14
+2026-12-07 20:14:28 | INFO     | PAIR JPM/BAC: signal=EXIT Z=0.30
+2026-12-07 20:14:29 | INFO     | PAIR META/GOOGL: Z=-0.87 — Kalman Z=-0.87 — neutral band
+2026-12-07 20:14:29 | INFO     | PAIR V/MA: Z=1.53 — Kalman Z=1.53 — neutral band
+2026-12-07 20:14:29 | INFO     | PAIR AMZN/COST: Z=-0.88 — Kalman Z=-0.88 — neutral band
+2026-12-07 20:14:29 | INFO     | PAIR JNJ/ABBV: Z=-1.42 — Kalman Z=-1.42 — neutral band
+2026-12-07 20:14:29 | INFO     | Pairs cycle complete. Open pairs: 0
+2026-12-07 20:14:29 | INFO     | State saved (run #3191)
+2026-12-07 20:14:29 | INFO     | Cycle complete.

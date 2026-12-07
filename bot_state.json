@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3190,
+  "run_count": 3191,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2609,12 +2609,12 @@
   ],
   "open_pairs": {},
   "trailing_high": {
-    "PG": 175.17,
+    "PG": 176.82,
     "PEP": 144.835,
     "UNH": 366.14,
     "HD": 354.52,
-    "MA": 666.28,
-    "V": 430.09,
+    "MA": 674.925,
+    "V": 434.05,
     "AVAXUSD": 6.1302,
     "SOLUSD": 62.46,
     "DOTUSD": 0.5254,
@@ -2661,17 +2661,8 @@
       -6.252000000000001
     ]
   },
-  "sell_cooldowns": {
-    "CRM": 1796312372.834229,
-    "BTCUSD": 1796331221.6204033,
-    "DOTUSD": 1796374001.3176806,
-    "LINKUSD": 1796419400.3681087,
-    "UNIUSD": 1796419400.4492269,
-    "AAVEUSD": 1796438852.071923,
-    "BCHUSD": 1796438852.343905,
-    "LTCUSD": 1796438852.4127812
-  },
-  "last_full_scan_date": "2026-12-03",
+  "sell_cooldowns": {},
+  "last_full_scan_date": "2026-12-07",
   "position_strategies": {
     "V": {
       "mean_reversion": {

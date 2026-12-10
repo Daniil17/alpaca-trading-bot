@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3204,
+  "run_count": 3205,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2605,16 +2605,25 @@
       "price": 7.31265,
       "is_crypto": true,
       "score": 0.253
+    },
+    {
+      "time": "2026-12-10 14:52 GMT",
+      "action": "SELL",
+      "symbol": "PEP",
+      "amount": 448.13,
+      "price": 134.58,
+      "is_crypto": false,
+      "pnl": -24.37,
+      "reason": "HARD STOP-LOSS: -5.2%"
     }
   ],
   "open_pairs": {},
   "trailing_high": {
     "PG": 176.82,
-    "PEP": 144.835,
     "UNH": 366.14,
     "HD": 354.52,
     "MA": 674.925,
-    "V": 434.05,
+    "V": 435.815,
     "AVAXUSD": 6.1302,
     "SOLUSD": 62.46,
     "DOTUSD": 0.5514,
@@ -2639,7 +2648,6 @@
       -7.135
     ],
     "volume_flow": [
-      -5.425,
       0.8629411414628273,
       -1.772,
       -5.784000000000001,
@@ -2658,11 +2666,14 @@
       -6.427,
       0.9375722440210954,
       -7.697,
-      -6.252000000000001
+      -6.252000000000001,
+      -5.159
     ]
   },
-  "sell_cooldowns": {},
-  "last_full_scan_date": "2026-12-07",
+  "sell_cooldowns": {
+    "PEP": 1796914342.110316
+  },
+  "last_full_scan_date": "2026-12-10",
   "position_strategies": {
     "V": {
       "mean_reversion": {
@@ -2820,32 +2831,6 @@
         "vpt_slope": 0.6478,
         "vol_ratio": 0.92,
         "reason": "VPT rising (accumulation, slope 0.648)"
-      }
-    },
-    "PEP": {
-      "mean_reversion": {
-        "score": -0.5,
-        "rsi": 68.8,
-        "bb_position": 1.152,
-        "reason": "Price at upper Bollinger Band"
-      },
-      "momentum": {
-        "score": 0.798,
-        "adx": 29.9,
-        "ema_fast": 131.86,
-        "ema_slow": 131.33,
-        "reason": "Bullish EMA crossover (fresh) | Strong trend (ADX 30)"
-      },
-      "news_sentiment": {
-        "score": 0,
-        "reason": "No positive news sentiment",
-        "sentiment": 0.0
-      },
-      "volume_flow": {
-        "score": 1.0,
-        "vpt_slope": 0.743,
-        "vol_ratio": 0.93,
-        "reason": "VPT rising (accumulation, slope 0.743)"
       }
     },
     "UNH": {

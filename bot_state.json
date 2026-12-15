@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3219,
+  "run_count": 3220,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2615,13 +2615,58 @@
       "is_crypto": false,
       "pnl": -24.37,
       "reason": "HARD STOP-LOSS: -5.2%"
+    },
+    {
+      "time": "2026-12-15 15:17 GMT",
+      "action": "SELL",
+      "symbol": "HD",
+      "amount": 6539.02,
+      "price": 336.37,
+      "is_crypto": false,
+      "pnl": -349.72,
+      "reason": "HARD STOP-LOSS: -5.1%"
+    },
+    {
+      "time": "2026-12-15 15:17 GMT",
+      "action": "SELL",
+      "symbol": "UNH",
+      "amount": 7068.77,
+      "price": 340.0053,
+      "is_crypto": false,
+      "pnl": 142.68,
+      "reason": "TRAILING STOP: price fell 7% from peak $366.14 (peak gain was +9.9%)"
+    },
+    {
+      "time": "2026-12-15 15:18 GMT",
+      "action": "BUY",
+      "symbol": "PEP",
+      "amount": 7790.12,
+      "price": 140.54,
+      "is_crypto": false,
+      "score": 0.371
+    },
+    {
+      "time": "2026-12-15 15:18 GMT",
+      "action": "BUY",
+      "symbol": "JNJ",
+      "amount": 7562.14,
+      "price": 259.53,
+      "is_crypto": false,
+      "score": 0.33
+    },
+    {
+      "time": "2026-12-15 15:18 GMT",
+      "action": "BUY",
+      "symbol": "MSFT",
+      "amount": 6029.99,
+      "price": 430.7,
+      "is_crypto": false,
+      "score": 0.226
     }
   ],
   "open_pairs": {},
   "trailing_high": {
     "PG": 176.82,
-    "UNH": 366.14,
-    "HD": 354.52,
     "MA": 674.925,
     "V": 435.815,
     "AVAXUSD": 6.1302,
@@ -2648,8 +2693,6 @@
       -7.135
     ],
     "volume_flow": [
-      0.8629411414628273,
-      -1.772,
       -5.784000000000001,
       -1.5034562211981481,
       -0.757,
@@ -2667,13 +2710,16 @@
       0.9375722440210954,
       -7.697,
       -6.252000000000001,
-      -5.159
+      -5.159,
+      -5.077,
+      2.060072054248224
     ]
   },
   "sell_cooldowns": {
-    "PEP": 1796914342.110316
+    "HD": 1797347872.074956,
+    "UNH": 1797347872.7292202
   },
-  "last_full_scan_date": "2026-12-10",
+  "last_full_scan_date": "2026-12-15",
   "position_strategies": {
     "V": {
       "mean_reversion": {
@@ -2729,30 +2775,28 @@
     },
     "JNJ": {
       "mean_reversion": {
-        "score": 0.2,
-        "rsi": 49.5,
-        "bb_position": 0.291,
-        "reason": "Price near lower band"
+        "score": 0.0,
+        "rsi": 56.4,
+        "bb_position": 0.658,
+        "reason": "Neutral"
       },
       "momentum": {
-        "score": 0.133,
-        "adx": 20.7,
-        "ema_fast": 268.63,
-        "ema_slow": 266.85,
-        "reason": "Uptrend (EMA spread 0.7%) | Weak trend (ADX 21)"
+        "score": 0.303,
+        "adx": 25.9,
+        "ema_fast": 278.21,
+        "ema_slow": 273.14,
+        "reason": "Uptrend (EMA spread 1.9%) | Strong trend (ADX 26)"
       },
       "news_sentiment": {
-        "score": 0.7,
-        "rsi": 49.5,
-        "recent_max_rsi": 65.3,
-        "sentiment": 1.0,
-        "reason": "Pullback entry! RSI 65->50 | Sentiment: 1.00"
+        "score": 0,
+        "reason": "No positive news sentiment",
+        "sentiment": 0.0
       },
       "volume_flow": {
-        "score": 0.172,
-        "vpt_slope": 0.086,
-        "vol_ratio": 0.76,
-        "reason": "VPT rising (accumulation, slope 0.086)"
+        "score": 1.0,
+        "vpt_slope": 1.2988,
+        "vol_ratio": 1.2,
+        "reason": "VPT rising (accumulation, slope 1.299)"
       }
     },
     "PG": {
@@ -2833,32 +2877,6 @@
         "reason": "VPT rising (accumulation, slope 0.648)"
       }
     },
-    "UNH": {
-      "mean_reversion": {
-        "score": -0.2,
-        "rsi": 66.0,
-        "bb_position": 0.865,
-        "reason": "Price near upper band"
-      },
-      "momentum": {
-        "score": 0.554,
-        "adx": 35.6,
-        "ema_fast": 404.23,
-        "ema_slow": 394.69,
-        "reason": "Uptrend (EMA spread 2.4%) | Strong trend (ADX 36)"
-      },
-      "news_sentiment": {
-        "score": 0,
-        "reason": "No positive news sentiment",
-        "sentiment": 0.0
-      },
-      "volume_flow": {
-        "score": 1.0,
-        "vpt_slope": 0.8892,
-        "vol_ratio": 0.64,
-        "reason": "VPT rising (accumulation, slope 0.889)"
-      }
-    },
     "KO": {
       "mean_reversion": {
         "score": -0.2,
@@ -2885,19 +2903,19 @@
         "reason": "VPT rising (accumulation, slope 0.689) | High volume (1.5x avg)"
       }
     },
-    "HD": {
+    "PEP": {
       "mean_reversion": {
-        "score": -0.2,
-        "rsi": 64.2,
-        "bb_position": 0.812,
-        "reason": "Price near upper band"
+        "score": 0.0,
+        "rsi": 56.7,
+        "bb_position": 0.643,
+        "reason": "Neutral"
       },
       "momentum": {
-        "score": 0.762,
-        "adx": 43.1,
-        "ema_fast": 333.19,
-        "ema_slow": 321.82,
-        "reason": "Uptrend (EMA spread 3.5%) | Strong trend (ADX 43)"
+        "score": 0.563,
+        "adx": 36.7,
+        "ema_fast": 141.96,
+        "ema_slow": 138.79,
+        "reason": "Uptrend (EMA spread 2.3%) | Strong trend (ADX 37)"
       },
       "news_sentiment": {
         "score": 0,
@@ -2906,9 +2924,37 @@
       },
       "volume_flow": {
         "score": 1.0,
-        "vpt_slope": 4.2222,
-        "vol_ratio": 1.16,
-        "reason": "VPT rising (accumulation, slope 4.222)"
+        "vpt_slope": 1.8746,
+        "vol_ratio": 0.94,
+        "reason": "VPT rising (accumulation, slope 1.875)"
+      }
+    },
+    "MSFT": {
+      "mean_reversion": {
+        "score": 0.5,
+        "rsi": 41.9,
+        "bb_position": 0.038,
+        "reason": "Price at lower Bollinger Band"
+      },
+      "momentum": {
+        "score": -0.4,
+        "adx": 17.9,
+        "ema_fast": 523.95,
+        "ema_slow": 524.68,
+        "reason": "Bearish EMA crossover (fresh) | Weak trend (ADX 18)"
+      },
+      "news_sentiment": {
+        "score": 0.08,
+        "rsi": 41.9,
+        "recent_max_rsi": 64.4,
+        "sentiment": 0.2,
+        "reason": "Positive news + low RSI (42) | Sentiment: 0.20"
+      },
+      "volume_flow": {
+        "score": 0.0,
+        "vpt_slope": -0.0375,
+        "vol_ratio": 1.01,
+        "reason": "VPT flat (-0.037)"
       }
     }
   }

@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3226,
+  "run_count": 3227,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2684,8 +2684,7 @@
     "LINKUSD": 7.6062,
     "UNIUSD": 4.07524,
     "JNJ": 256.52,
-    "MSFT": 430.79,
-    "PEP": 138.539603
+    "MSFT": 430.79
   },
   "strategy_pnl": {
     "mean_reversion": [

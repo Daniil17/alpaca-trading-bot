@@ -98062,3 +98062,85 @@
 2026-12-17 11:28:16 | INFO     | Crypto cycle complete. Positions: 4, Invested: $5,758.46
 2026-12-17 11:28:16 | INFO     | State saved (run #3231)
 2026-12-17 11:28:16 | INFO     | Cycle complete.
+2026-12-17 17:17:58 | INFO     | =======================================================
+2026-12-17 17:17:58 | INFO     |   TRADING BOT — Single Cycle
+2026-12-17 17:17:58 | INFO     |   2026-12-17 17:17:58 UTC
+2026-12-17 17:17:58 | INFO     |   Mode: PAPER
+2026-12-17 17:17:58 | INFO     | =======================================================
+2026-12-17 17:17:58 | INFO     | State loaded: peak=$101,273.36, run #3231, trades=280
+2026-12-17 17:17:58 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-17 17:17:59 | INFO     | Account mode verified: PAPER | Equity: $91,706.98
+2026-12-17 17:17:59 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-17 17:18:02 | INFO     | Processed Telegram commands
+2026-12-17 17:18:02 | INFO     | Portfolio: $91,708.85 | Cash: $46,343.13
+2026-12-17 17:18:02 | INFO     | Dynamic universe: 28/28 symbols selected (cutoff $13.8M daily dollar vol)
+2026-12-17 17:18:02 | INFO     | Pre-fetching bars for 28 symbols...
+2026-12-17 17:18:05 | INFO     | --- Phase 1: Checking exits ---
+2026-12-17 17:18:05 | INFO     | --- Phase 2: Scanning for opportunities ---
+2026-12-17 17:18:06 | INFO     | News scan: 56 articles, 7 stocks with sentiment
+2026-12-17 17:18:06 | INFO     | Buy candidates: MCD (0.384), HD (0.378), COST (0.370), PEP (0.350), DIS (0.349)
+2026-12-17 17:18:06 | INFO     | --- Phase 3: Executing trades ---
+2026-12-17 17:18:07 | INFO     | BUY: MCD | $8039.04 @ ~$283.61 | Score: 0.384 | SL=$274.29 TP=$302.25
+2026-12-17 17:18:07 | WARNING  | API call failed (attempt 1/3): {"code":42210000,"message":"notional orders must have order_class=simple"} — retrying in 2.0s
+2026-12-17 17:18:09 | WARNING  | API call failed (attempt 2/3): {"code":42210000,"message":"notional orders must have order_class=simple"} — retrying in 4.0s
+2026-12-17 17:18:13 | ERROR    | API call failed after 3 attempts: {"code":42210000,"message":"notional orders must have order_class=simple"}
+2026-12-17 17:18:13 | WARNING  | Bracket order failed for MCD — falling back to market + stop
+2026-12-17 17:18:13 | INFO     | BUY MARKET: MCD | $8039.04
+2026-12-17 17:18:13 | WARNING  | API call failed (attempt 1/3): {"code":42210000,"message":"stop/stop_limit fractional GTC orders are not enabled"} — retrying in 2.0s
+2026-12-17 17:18:16 | WARNING  | API call failed (attempt 2/3): {"code":42210000,"message":"stop/stop_limit fractional GTC orders are not enabled"} — retrying in 4.0s
+2026-12-17 17:18:20 | ERROR    | API call failed after 3 attempts: {"code":42210000,"message":"stop/stop_limit fractional GTC orders are not enabled"}
+2026-12-17 17:18:21 | INFO     | BUY: HD | $346.06 @ ~$335.13 | Score: 0.378 | SL=$321.75 TP=$361.90
+2026-12-17 17:18:21 | WARNING  | API call failed (attempt 1/3): {"code":42210000,"message":"notional orders must have order_class=simple"} — retrying in 2.0s
+2026-12-17 17:18:23 | WARNING  | API call failed (attempt 2/3): {"code":42210000,"message":"notional orders must have order_class=simple"} — retrying in 4.0s
+2026-12-17 17:18:27 | ERROR    | API call failed after 3 attempts: {"code":42210000,"message":"notional orders must have order_class=simple"}
+2026-12-17 17:18:27 | WARNING  | Bracket order failed for HD — falling back to market + stop
+2026-12-17 17:18:27 | INFO     | BUY MARKET: HD | $346.06
+2026-12-17 17:18:27 | WARNING  | API call failed (attempt 1/3): {"code":42210000,"message":"stop/stop_limit fractional GTC orders are not enabled"} — retrying in 2.0s
+2026-12-17 17:18:29 | WARNING  | API call failed (attempt 2/3): {"code":42210000,"message":"stop/stop_limit fractional GTC orders are not enabled"} — retrying in 4.0s
+2026-12-17 17:18:33 | ERROR    | API call failed after 3 attempts: {"code":42210000,"message":"stop/stop_limit fractional GTC orders are not enabled"}
+2026-12-17 17:18:34 | INFO     | BLOCKED: COST — Max 3 positions in Consumer sector
+2026-12-17 17:18:34 | INFO     | BLOCKED: PEP — Max 3 positions in Consumer sector
+2026-12-17 17:18:34 | INFO     | BLOCKED: DIS — Max 3 positions in Consumer sector
+2026-12-17 17:18:34 | INFO     | BLOCKED: WMT — Max 3 positions in Consumer sector
+2026-12-17 17:18:34 | INFO     | BLOCKED: KO — Max 3 positions in Consumer sector
+2026-12-17 17:18:34 | INFO     | 
+=======================================================
+2026-12-17 17:18:34 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-17 17:18:34 | INFO     | =======================================================
+2026-12-17 17:18:34 | INFO     | Crypto: 4 positions | $5,891.66 invested (6.4% of portfolio)
+2026-12-17 17:18:34 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-17 17:18:34 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-17 17:18:34 | ERROR    | Non-retryable error: {"message":"invalid symbol: DOTUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-17 17:18:34 | ERROR    | Non-retryable error: {"message":"invalid symbol: LINKUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-17 17:18:34 | ERROR    | Non-retryable error: {"message":"invalid symbol: UNIUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-17 17:18:34 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-17 17:18:35 | INFO     | News scan: 56 articles, 0 stocks with sentiment
+2026-12-17 17:18:36 | INFO     | No crypto buy signals this cycle
+2026-12-17 17:18:36 | INFO     | --- Crypto Phase 3: Executing crypto trades ---
+2026-12-17 17:18:36 | INFO     | Crypto cycle complete. Positions: 4, Invested: $5,891.66
+2026-12-17 17:18:36 | INFO     | 
+=======================================================
+2026-12-17 17:18:36 | INFO     |   PAIRS TRADING CYCLE (Statistical Arbitrage)
+2026-12-17 17:18:36 | INFO     | =======================================================
+2026-12-17 17:18:36 | INFO     | --- Pairs Phase 1: Checking exits ---
+2026-12-17 17:18:36 | INFO     | --- Pairs Phase 2: Scanning for pair signals ---
+2026-12-17 17:18:36 | INFO     | PAIR KO/PEP: Z=0.71 — Kalman Z=0.71 — neutral band
+2026-12-17 17:18:36 | INFO     | PAIR JPM/BAC: Z=0.79 — Kalman Z=0.79 — neutral band
+2026-12-17 17:18:37 | INFO     | PAIR META/GOOGL: signal=EXIT Z=0.46
+2026-12-17 17:18:37 | INFO     | PAIR V/MA: signal=EXIT Z=0.04
+2026-12-17 17:18:37 | INFO     | PAIR AMZN/COST: signal=LONG_Y_SHORT_X Z=-2.39
+2026-12-17 17:18:37 | INFO     | PAIR JNJ/ABBV: signal=EXIT Z=-0.25
+2026-12-17 17:18:37 | INFO     | PAIRS TRADE: long COST ($3668.35) | short AMZN ($3668.35) | Z=-2.39 | hedge_ratio=4.056
+2026-12-17 17:18:37 | INFO     | BUY MARKET: COST | $3668.35
+2026-12-17 17:18:37 | WARNING  | API call failed (attempt 1/3): {"code":42210000,"message":"fractional orders cannot be sold short"} — retrying in 2.0s
+2026-12-17 17:18:39 | WARNING  | API call failed (attempt 2/3): {"code":42210000,"message":"fractional orders cannot be sold short"} — retrying in 4.0s
+2026-12-17 17:18:44 | ERROR    | API call failed after 3 attempts: {"code":42210000,"message":"fractional orders cannot be sold short"}
+2026-12-17 17:18:44 | WARNING  | PAIRS: one leg failed for AMZN_COST — closing both
+2026-12-17 17:18:44 | INFO     | CLOSED POSITION: COST
+2026-12-17 17:18:44 | INFO     | Pairs cycle complete. Open pairs: 0
+2026-12-17 17:18:44 | INFO     | State saved (run #3232)
+2026-12-17 17:18:44 | INFO     | Cycle complete.

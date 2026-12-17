@@ -98202,3 +98202,36 @@
 2026-12-17 18:13:54 | INFO     | Pairs cycle complete. Open pairs: 0
 2026-12-17 18:13:54 | INFO     | State saved (run #3233)
 2026-12-17 18:13:54 | INFO     | Cycle complete.
+2026-12-17 22:12:14 | INFO     | =======================================================
+2026-12-17 22:12:14 | INFO     |   TRADING BOT — Single Cycle
+2026-12-17 22:12:14 | INFO     |   2026-12-17 22:12:14 UTC
+2026-12-17 22:12:14 | INFO     |   Mode: PAPER
+2026-12-17 22:12:14 | INFO     | =======================================================
+2026-12-17 22:12:14 | INFO     | State loaded: peak=$101,273.36, run #3233, trades=282
+2026-12-17 22:12:14 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-17 22:12:14 | INFO     | Account mode verified: PAPER | Equity: $92,013.59
+2026-12-17 22:12:15 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-17 22:12:17 | INFO     | Processed Telegram commands
+2026-12-17 22:12:18 | INFO     | Market closed — skipping stock/pairs cycle (crypto will still run)
+2026-12-17 22:12:18 | INFO     | Portfolio: $92,013.59 | Cash: $37,955.49
+2026-12-17 22:12:18 | INFO     | 
+=======================================================
+2026-12-17 22:12:18 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-17 22:12:18 | INFO     | =======================================================
+2026-12-17 22:12:18 | INFO     | Crypto: 4 positions | $5,934.52 invested (6.4% of portfolio)
+2026-12-17 22:12:18 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-17 22:12:18 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-17 22:12:18 | ERROR    | Non-retryable error: {"message":"invalid symbol: DOTUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-17 22:12:18 | ERROR    | Non-retryable error: {"message":"invalid symbol: LINKUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-17 22:12:18 | ERROR    | Non-retryable error: {"message":"invalid symbol: UNIUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-17 22:12:18 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-17 22:12:19 | INFO     | News scan: 60 articles, 0 stocks with sentiment
+2026-12-17 22:12:20 | INFO     | No crypto buy signals this cycle
+2026-12-17 22:12:20 | INFO     | --- Crypto Phase 3: Executing crypto trades ---
+2026-12-17 22:12:20 | INFO     | Crypto cycle complete. Positions: 4, Invested: $5,934.52
+2026-12-17 22:12:20 | INFO     | State saved (run #3234)
+2026-12-17 22:12:20 | INFO     | Cycle complete.

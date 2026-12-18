@@ -98366,3 +98366,66 @@
 2026-12-18 10:34:15 | INFO     | Crypto: max positions reached (5) — skipping buys
 2026-12-18 10:34:15 | INFO     | State saved (run #3238)
 2026-12-18 10:34:15 | INFO     | Cycle complete.
+2026-12-18 16:29:54 | INFO     | =======================================================
+2026-12-18 16:29:54 | INFO     |   TRADING BOT — Single Cycle
+2026-12-18 16:29:54 | INFO     |   2026-12-18 16:29:54 UTC
+2026-12-18 16:29:54 | INFO     |   Mode: PAPER
+2026-12-18 16:29:54 | INFO     | =======================================================
+2026-12-18 16:29:54 | INFO     | State loaded: peak=$101,273.36, run #3238, trades=283
+2026-12-18 16:29:54 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-18 16:29:55 | INFO     | Account mode verified: PAPER | Equity: $92,738.35
+2026-12-18 16:29:55 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-18 16:29:57 | INFO     | Processed Telegram commands
+2026-12-18 16:29:58 | INFO     | Portfolio: $92,737.58 | Cash: $36,603.77
+2026-12-18 16:29:58 | INFO     | Dynamic universe: 28/28 symbols selected (cutoff $10.1M daily dollar vol)
+2026-12-18 16:29:58 | INFO     | Pre-fetching bars for 28 symbols...
+2026-12-18 16:30:00 | INFO     | --- Phase 1: Checking exits ---
+2026-12-18 16:30:00 | INFO     | --- Phase 2: Scanning for opportunities ---
+2026-12-18 16:30:01 | INFO     | News scan: 59 articles, 4 stocks with sentiment
+2026-12-18 16:30:01 | INFO     | Buy candidates: DIS (0.381), COST (0.370), WMT (0.356), PEP (0.343), KO (0.339)
+2026-12-18 16:30:01 | INFO     | --- Phase 3: Executing trades ---
+2026-12-18 16:30:01 | INFO     | BLOCKED: DIS — Max 3 positions in Consumer sector
+2026-12-18 16:30:01 | INFO     | BLOCKED: COST — Max 3 positions in Consumer sector
+2026-12-18 16:30:01 | INFO     | BLOCKED: WMT — Max 3 positions in Consumer sector
+2026-12-18 16:30:01 | INFO     | BLOCKED: PEP — Max 3 positions in Consumer sector
+2026-12-18 16:30:01 | INFO     | BLOCKED: KO — Max 3 positions in Consumer sector
+2026-12-18 16:30:01 | INFO     | 
+=======================================================
+2026-12-18 16:30:01 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-18 16:30:01 | INFO     | =======================================================
+2026-12-18 16:30:01 | INFO     | Crypto: 5 positions | $7,271.97 invested (7.8% of portfolio)
+2026-12-18 16:30:01 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-18 16:30:02 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-18 16:30:02 | ERROR    | Non-retryable error: {"message":"invalid symbol: BATUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-18 16:30:02 | ERROR    | Non-retryable error: {"message":"invalid symbol: DOTUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-18 16:30:02 | ERROR    | Non-retryable error: {"message":"invalid symbol: LINKUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-18 16:30:02 | ERROR    | Non-retryable error: {"message":"invalid symbol: UNIUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-18 16:30:02 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-18 16:30:02 | INFO     | Crypto: max positions reached (5) — skipping buys
+2026-12-18 16:30:02 | INFO     | 
+=======================================================
+2026-12-18 16:30:02 | INFO     |   PAIRS TRADING CYCLE (Statistical Arbitrage)
+2026-12-18 16:30:02 | INFO     | =======================================================
+2026-12-18 16:30:02 | INFO     | --- Pairs Phase 1: Checking exits ---
+2026-12-18 16:30:02 | INFO     | --- Pairs Phase 2: Scanning for pair signals ---
+2026-12-18 16:30:02 | INFO     | PAIR KO/PEP: Z=0.71 — Kalman Z=0.71 — neutral band
+2026-12-18 16:30:02 | INFO     | PAIR JPM/BAC: Z=0.79 — Kalman Z=0.79 — neutral band
+2026-12-18 16:30:02 | INFO     | PAIR META/GOOGL: signal=EXIT Z=0.46
+2026-12-18 16:30:03 | INFO     | PAIR V/MA: signal=EXIT Z=0.04
+2026-12-18 16:30:03 | INFO     | PAIR AMZN/COST: signal=LONG_Y_SHORT_X Z=-2.39
+2026-12-18 16:30:03 | INFO     | PAIR JNJ/ABBV: signal=EXIT Z=-0.25
+2026-12-18 16:30:03 | INFO     | PAIRS TRADE: long COST ($3709.50) | short AMZN ($3709.50) | Z=-2.39 | hedge_ratio=4.056
+2026-12-18 16:30:04 | INFO     | BUY MARKET: COST | $3709.5
+2026-12-18 16:30:05 | WARNING  | API call failed (attempt 1/3): {"code":42210000,"message":"fractional orders cannot be sold short"} — retrying in 2.0s
+2026-12-18 16:30:08 | WARNING  | API call failed (attempt 2/3): {"code":42210000,"message":"fractional orders cannot be sold short"} — retrying in 4.0s
+2026-12-18 16:30:13 | ERROR    | API call failed after 3 attempts: {"code":42210000,"message":"fractional orders cannot be sold short"}
+2026-12-18 16:30:13 | WARNING  | PAIRS: one leg failed for AMZN_COST — closing both
+2026-12-18 16:30:13 | INFO     | CLOSED POSITION: COST
+2026-12-18 16:30:13 | INFO     | Pairs cycle complete. Open pairs: 0
+2026-12-18 16:30:13 | INFO     | State saved (run #3239)
+2026-12-18 16:30:13 | INFO     | Cycle complete.

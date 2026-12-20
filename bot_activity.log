@@ -98742,3 +98742,35 @@
 2026-12-19 22:05:32 | INFO     | Crypto: max positions reached (5) — skipping buys
 2026-12-19 22:05:32 | INFO     | State saved (run #3248)
 2026-12-19 22:05:32 | INFO     | Cycle complete.
+2026-12-20 00:54:42 | INFO     | =======================================================
+2026-12-20 00:54:42 | INFO     |   TRADING BOT — Single Cycle
+2026-12-20 00:54:42 | INFO     |   2026-12-20 00:54:42 UTC
+2026-12-20 00:54:42 | INFO     |   Mode: PAPER
+2026-12-20 00:54:42 | INFO     | =======================================================
+2026-12-20 00:54:42 | INFO     | State loaded: peak=$101,273.36, run #3248, trades=283
+2026-12-20 00:54:42 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-20 00:54:42 | INFO     | Account mode verified: PAPER | Equity: $92,908.53
+2026-12-20 00:54:43 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-20 00:54:45 | INFO     | Processed Telegram commands
+2026-12-20 00:54:45 | INFO     | Market closed — skipping stock/pairs cycle (crypto will still run)
+2026-12-20 00:54:45 | INFO     | Portfolio: $92,908.53 | Cash: $36,600.25
+2026-12-20 00:54:45 | INFO     | 
+=======================================================
+2026-12-20 00:54:45 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-20 00:54:45 | INFO     | =======================================================
+2026-12-20 00:54:45 | INFO     | Crypto: 5 positions | $7,653.23 invested (8.2% of portfolio)
+2026-12-20 00:54:45 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-20 00:54:46 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-20 00:54:46 | ERROR    | Non-retryable error: {"message":"invalid symbol: BATUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-20 00:54:46 | ERROR    | Non-retryable error: {"message":"invalid symbol: DOTUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-20 00:54:46 | ERROR    | Non-retryable error: {"message":"invalid symbol: LINKUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-20 00:54:46 | ERROR    | Non-retryable error: {"message":"invalid symbol: UNIUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-20 00:54:46 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-20 00:54:46 | INFO     | Crypto: max positions reached (5) — skipping buys
+2026-12-20 00:54:46 | INFO     | State saved (run #3249)
+2026-12-20 00:54:46 | INFO     | Cycle complete.

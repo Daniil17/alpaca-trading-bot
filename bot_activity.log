@@ -98870,3 +98870,36 @@
 2026-12-20 16:19:42 | INFO     | Crypto: max positions reached (5) — skipping buys
 2026-12-20 16:19:42 | INFO     | State saved (run #3252)
 2026-12-20 16:19:42 | INFO     | Cycle complete.
+2026-12-20 20:12:56 | INFO     | =======================================================
+2026-12-20 20:12:56 | INFO     |   TRADING BOT — Single Cycle
+2026-12-20 20:12:56 | INFO     |   2026-12-20 20:12:56 UTC
+2026-12-20 20:12:56 | INFO     |   Mode: PAPER
+2026-12-20 20:12:56 | INFO     | =======================================================
+2026-12-20 20:12:56 | INFO     | State loaded: peak=$101,273.36, run #3252, trades=283
+2026-12-20 20:12:56 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-20 20:12:56 | INFO     | Account mode verified: PAPER | Equity: $92,840.03
+2026-12-20 20:12:56 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-20 20:13:01 | WARNING  | Failed to get Telegram updates: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8640977004:AAHYAE5GkSpDNAwSpctwHyM3rqtJcm-WIkU/getUpdates?offset=0&timeout=2&allowed_updates=%5B%22message%22%2C+%22callback_query%22%5D (Caused by NewConnectionError("HTTPSConnection(host='api.telegram.org', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+2026-12-20 20:13:01 | INFO     | Processed Telegram commands
+2026-12-20 20:13:01 | INFO     | Market closed — skipping stock/pairs cycle (crypto will still run)
+2026-12-20 20:13:01 | INFO     | Portfolio: $92,840.03 | Cash: $36,600.25
+2026-12-20 20:13:01 | INFO     | 
+=======================================================
+2026-12-20 20:13:01 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-20 20:13:01 | INFO     | =======================================================
+2026-12-20 20:13:01 | INFO     | Crypto: 5 positions | $7,584.72 invested (8.2% of portfolio)
+2026-12-20 20:13:01 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-20 20:13:01 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-20 20:13:01 | ERROR    | Non-retryable error: {"message":"invalid symbol: BATUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-20 20:13:01 | ERROR    | Non-retryable error: {"message":"invalid symbol: DOTUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-20 20:13:01 | ERROR    | Non-retryable error: {"message":"invalid symbol: LINKUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-20 20:13:01 | ERROR    | Non-retryable error: {"message":"invalid symbol: UNIUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-20 20:13:01 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-20 20:13:01 | INFO     | Crypto: max positions reached (5) — skipping buys
+2026-12-20 20:13:01 | INFO     | State saved (run #3253)
+2026-12-20 20:13:01 | INFO     | Cycle complete.

@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3257,
+  "run_count": 3258,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2699,6 +2699,16 @@
       "price": 0.062505,
       "is_crypto": true,
       "score": 0.442
+    },
+    {
+      "time": "2026-12-21 21:03 GMT",
+      "action": "SELL",
+      "symbol": "BATUSD",
+      "amount": 1307.75,
+      "price": 0.060791,
+      "is_crypto": true,
+      "pnl": -40.42,
+      "reason": "TRAILING STOP: price fell 12% from peak $0.07 (peak gain was +11.8%)"
     }
   ],
   "open_pairs": {},
@@ -2713,8 +2723,7 @@
     "JNJ": 256.52,
     "MSFT": 449.965,
     "HD": 333.95,
-    "MCD": 285.07,
-    "BATUSD": 0.0700944
+    "MCD": 285.07
   },
   "strategy_pnl": {
     "mean_reversion": [
@@ -2756,7 +2765,9 @@
       2.060072054248224
     ]
   },
-  "sell_cooldowns": {},
+  "sell_cooldowns": {
+    "BATUSD": 1797887030.6888301
+  },
   "last_full_scan_date": "2026-12-18",
   "position_strategies": {
     "V": {

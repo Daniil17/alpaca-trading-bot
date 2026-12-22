@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3263,
+  "run_count": 3264,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2719,18 +2719,27 @@
       "is_crypto": true,
       "pnl": 108.02,
       "reason": "TRAILING STOP: price fell 12% from peak $0.60 (peak gain was +22.9%)"
+    },
+    {
+      "time": "2026-12-22 19:49 GMT",
+      "action": "BUY",
+      "symbol": "AAPL",
+      "amount": 7780.87,
+      "price": 341.83,
+      "is_crypto": false,
+      "score": 0.24
     }
   ],
   "open_pairs": {},
   "trailing_high": {
     "PG": 176.82,
     "MA": 674.925,
-    "V": 435.815,
+    "V": 437.07,
     "AVAXUSD": 6.1424,
     "LINKUSD": 8.013,
     "UNIUSD": 4.5397,
     "JNJ": 256.52,
-    "MSFT": 449.965,
+    "MSFT": 457.56,
     "HD": 333.95,
     "MCD": 285.07
   },
@@ -2778,7 +2787,7 @@
     "BATUSD": 1797887030.6888301,
     "DOTUSD": 1797946516.9303565
   },
-  "last_full_scan_date": "2026-12-18",
+  "last_full_scan_date": "2026-12-22",
   "position_strategies": {
     "V": {
       "mean_reversion": {
@@ -3066,6 +3075,34 @@
         "vpt_slope": 1.4446,
         "vol_ratio": 1.01,
         "reason": "VPT rising (accumulation, slope 1.445)"
+      }
+    },
+    "AAPL": {
+      "mean_reversion": {
+        "score": 0.0,
+        "rsi": 52.6,
+        "bb_position": 0.555,
+        "reason": "Neutral"
+      },
+      "momentum": {
+        "score": 0.036,
+        "adx": 15.7,
+        "ema_fast": 349.03,
+        "ema_slow": 346.56,
+        "reason": "Uptrend (EMA spread 0.7%) | Weak trend (ADX 16)"
+      },
+      "news_sentiment": {
+        "score": 0.05,
+        "rsi": 52.6,
+        "recent_max_rsi": 60.6,
+        "sentiment": 0.5,
+        "reason": "Positive news but RSI neutral (53) | Sentiment: 0.50"
+      },
+      "volume_flow": {
+        "score": 1.0,
+        "vpt_slope": 2.3438,
+        "vol_ratio": 1.16,
+        "reason": "VPT rising (accumulation, slope 2.344)"
       }
     }
   }

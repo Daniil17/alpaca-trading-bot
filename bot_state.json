@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3262,
+  "run_count": 3263,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2709,6 +2709,16 @@
       "is_crypto": true,
       "pnl": -40.42,
       "reason": "TRAILING STOP: price fell 12% from peak $0.07 (peak gain was +11.8%)"
+    },
+    {
+      "time": "2026-12-22 13:35 GMT",
+      "action": "SELL",
+      "symbol": "DOTUSD",
+      "amount": 1481.82,
+      "price": 0.5255,
+      "is_crypto": true,
+      "pnl": 108.02,
+      "reason": "TRAILING STOP: price fell 12% from peak $0.60 (peak gain was +22.9%)"
     }
   ],
   "open_pairs": {},
@@ -2717,7 +2727,6 @@
     "MA": 674.925,
     "V": 435.815,
     "AVAXUSD": 6.1424,
-    "DOTUSD": 0.59883,
     "LINKUSD": 8.013,
     "UNIUSD": 4.5397,
     "JNJ": 256.52,
@@ -2766,7 +2775,8 @@
     ]
   },
   "sell_cooldowns": {
-    "BATUSD": 1797887030.6888301
+    "BATUSD": 1797887030.6888301,
+    "DOTUSD": 1797946516.9303565
   },
   "last_full_scan_date": "2026-12-18",
   "position_strategies": {

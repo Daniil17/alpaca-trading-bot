@@ -99460,3 +99460,60 @@
 2026-12-23 12:07:51 | INFO     | Crypto cycle complete. Positions: 4, Invested: $5,626.61
 2026-12-23 12:07:51 | INFO     | State saved (run #3269)
 2026-12-23 12:07:51 | INFO     | Cycle complete.
+2026-12-23 18:59:29 | INFO     | =======================================================
+2026-12-23 18:59:29 | INFO     |   TRADING BOT — Single Cycle
+2026-12-23 18:59:29 | INFO     |   2026-12-23 18:59:29 UTC
+2026-12-23 18:59:29 | INFO     |   Mode: PAPER
+2026-12-23 18:59:29 | INFO     | =======================================================
+2026-12-23 18:59:29 | INFO     | State loaded: peak=$101,273.36, run #3269, trades=287
+2026-12-23 18:59:29 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-23 18:59:29 | INFO     | Account mode verified: PAPER | Equity: $93,156.73
+2026-12-23 18:59:29 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-23 18:59:32 | INFO     | Processed Telegram commands
+2026-12-23 18:59:32 | INFO     | Portfolio: $93,155.58 | Cash: $30,207.14
+2026-12-23 18:59:32 | INFO     | Dynamic universe: 28/28 symbols selected (cutoff $11.1M daily dollar vol)
+2026-12-23 18:59:32 | INFO     | Pre-fetching bars for 28 symbols...
+2026-12-23 18:59:33 | INFO     | --- Phase 1: Checking exits ---
+2026-12-23 18:59:33 | INFO     | --- Phase 2: Scanning for opportunities ---
+2026-12-23 18:59:34 | INFO     | News scan: 59 articles, 6 stocks with sentiment
+2026-12-23 18:59:34 | INFO     | Buy candidates: DIS (0.419), COST (0.406), PEP (0.330), KO (0.325), WMT (0.292)
+2026-12-23 18:59:34 | INFO     | --- Phase 3: Executing trades ---
+2026-12-23 18:59:34 | INFO     | BLOCKED: DIS — Max 3 positions in Consumer sector
+2026-12-23 18:59:34 | INFO     | BLOCKED: COST — Max 3 positions in Consumer sector
+2026-12-23 18:59:34 | INFO     | BLOCKED: PEP — Max 3 positions in Consumer sector
+2026-12-23 18:59:34 | INFO     | BLOCKED: KO — Max 3 positions in Consumer sector
+2026-12-23 18:59:34 | INFO     | BLOCKED: WMT — Max 3 positions in Consumer sector
+2026-12-23 18:59:34 | INFO     | 
+=======================================================
+2026-12-23 18:59:34 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-23 18:59:34 | INFO     | =======================================================
+2026-12-23 18:59:34 | INFO     | Crypto: 4 positions | $5,691.98 invested (6.1% of portfolio)
+2026-12-23 18:59:34 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-23 18:59:34 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-23 18:59:34 | ERROR    | Non-retryable error: {"message":"invalid symbol: BATUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-23 18:59:34 | ERROR    | Non-retryable error: {"message":"invalid symbol: LINKUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-23 18:59:34 | ERROR    | Non-retryable error: {"message":"invalid symbol: UNIUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-23 18:59:34 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-23 18:59:35 | INFO     | News scan: 59 articles, 0 stocks with sentiment
+2026-12-23 18:59:35 | INFO     | No crypto buy signals this cycle
+2026-12-23 18:59:35 | INFO     | --- Crypto Phase 3: Executing crypto trades ---
+2026-12-23 18:59:35 | INFO     | Crypto cycle complete. Positions: 4, Invested: $5,691.98
+2026-12-23 18:59:35 | INFO     | 
+=======================================================
+2026-12-23 18:59:35 | INFO     |   PAIRS TRADING CYCLE (Statistical Arbitrage)
+2026-12-23 18:59:35 | INFO     | =======================================================
+2026-12-23 18:59:35 | INFO     | --- Pairs Phase 1: Checking exits ---
+2026-12-23 18:59:35 | INFO     | --- Pairs Phase 2: Scanning for pair signals ---
+2026-12-23 18:59:35 | INFO     | PAIR KO/PEP: signal=EXIT Z=0.09
+2026-12-23 18:59:35 | INFO     | PAIR JPM/BAC: Z=0.78 — Kalman Z=0.78 — neutral band
+2026-12-23 18:59:35 | INFO     | PAIR META/GOOGL: signal=EXIT Z=0.18
+2026-12-23 18:59:35 | INFO     | PAIR V/MA: signal=EXIT Z=0.20
+2026-12-23 18:59:35 | INFO     | PAIR AMZN/COST: signal=EXIT Z=0.17
+2026-12-23 18:59:35 | INFO     | PAIR JNJ/ABBV: Z=1.40 — Kalman Z=1.40 — neutral band
+2026-12-23 18:59:35 | INFO     | Pairs cycle complete. Open pairs: 0
+2026-12-23 18:59:35 | INFO     | State saved (run #3270)
+2026-12-23 18:59:35 | INFO     | Cycle complete.

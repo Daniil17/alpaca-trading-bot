@@ -99601,3 +99601,38 @@
 2026-12-23 23:49:57 | INFO     | Crypto cycle complete. Positions: 4, Invested: $5,727.38
 2026-12-23 23:49:57 | INFO     | State saved (run #3272)
 2026-12-23 23:49:57 | INFO     | Cycle complete.
+2026-12-24 01:13:05 | INFO     | =======================================================
+2026-12-24 01:13:05 | INFO     |   TRADING BOT — Single Cycle
+2026-12-24 01:13:05 | INFO     |   2026-12-24 01:13:05 UTC
+2026-12-24 01:13:05 | INFO     |   Mode: PAPER
+2026-12-24 01:13:05 | INFO     | =======================================================
+2026-12-24 01:13:05 | INFO     | State loaded: peak=$101,273.36, run #3272, trades=287
+2026-12-24 01:13:05 | INFO     | Connected to Alpaca (PAPER trading)
+2026-12-24 01:13:06 | INFO     | Account mode verified: PAPER | Equity: $93,189.27
+2026-12-24 01:13:06 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2026-12-24 01:13:08 | INFO     | Processed Telegram commands
+2026-12-24 01:13:08 | INFO     | Market closed — skipping stock/pairs cycle (crypto will still run)
+2026-12-24 01:13:08 | INFO     | Portfolio: $93,189.27 | Cash: $30,207.14
+2026-12-24 01:13:08 | INFO     | 
+=======================================================
+2026-12-24 01:13:08 | INFO     |   CRYPTO TRADING CYCLE
+2026-12-24 01:13:08 | INFO     | =======================================================
+2026-12-24 01:13:08 | INFO     | Crypto: 4 positions | $5,726.73 invested (6.1% of portfolio)
+2026-12-24 01:13:08 | INFO     | --- Crypto Phase 1: Checking exits ---
+2026-12-24 01:13:09 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-24 01:13:09 | ERROR    | Non-retryable error: {"message":"invalid symbol: BATUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-24 01:13:09 | ERROR    | Non-retryable error: {"message":"invalid symbol: LINKUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-24 01:13:09 | ERROR    | Non-retryable error: {"message":"invalid symbol: UNIUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2026-12-24 01:13:09 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2026-12-24 01:13:10 | INFO     | News scan: 60 articles, 0 stocks with sentiment
+2026-12-24 01:13:11 | INFO     | Crypto buy candidates: XRP/USD (0.282)
+2026-12-24 01:13:11 | INFO     | --- Crypto Phase 3: Executing crypto trades ---
+2026-12-24 01:13:11 | INFO     | CRYPTO BUY: XRP/USD | $1397.84 @ ~$0.774465 | Score: 0.282 | Regime: sideways
+2026-12-24 01:13:11 | INFO     | BUY CRYPTO: XRP/USD | $1397.84
+2026-12-24 01:13:12 | INFO     | Crypto cycle complete. Positions: 5, Invested: $7,124.57
+2026-12-24 01:13:12 | INFO     | State saved (run #3273)
+2026-12-24 01:13:12 | INFO     | Cycle complete.

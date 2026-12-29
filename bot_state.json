@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3305,
+  "run_count": 3306,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2770,14 +2770,14 @@
   "open_pairs": {},
   "trailing_high": {
     "PG": 176.82,
-    "MA": 683.67,
-    "V": 447.0175,
+    "MA": 684.56,
+    "V": 447.07,
     "AVAXUSD": 6.1424,
     "LINKUSD": 8.08,
-    "JNJ": 259.225,
+    "JNJ": 259.535,
     "MSFT": 462.06,
     "HD": 333.95,
-    "MCD": 289.67,
+    "MCD": 289.685,
     "BATUSD": 0.071115,
     "AAPL": 344.15,
     "XRPUSD": 0.8306,

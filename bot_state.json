@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3317,
+  "run_count": 3318,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2765,6 +2765,15 @@
       "price": 60.055,
       "is_crypto": true,
       "score": 0.314
+    },
+    {
+      "time": "2026-12-31 20:25 GMT",
+      "action": "BUY",
+      "symbol": "META",
+      "amount": 241.88,
+      "price": 700.85,
+      "is_crypto": false,
+      "score": 0.237
     }
   ],
   "open_pairs": {},
@@ -2823,10 +2832,8 @@
       2.060072054248224
     ]
   },
-  "sell_cooldowns": {
-    "UNIUSD": 1798514979.0917513
-  },
-  "last_full_scan_date": "2026-12-29",
+  "sell_cooldowns": {},
+  "last_full_scan_date": "2026-12-31",
   "position_strategies": {
     "V": {
       "mean_reversion": {
@@ -3142,6 +3149,32 @@
         "vpt_slope": 2.3438,
         "vol_ratio": 1.16,
         "reason": "VPT rising (accumulation, slope 2.344)"
+      }
+    },
+    "META": {
+      "mean_reversion": {
+        "score": 0.0,
+        "rsi": 49.2,
+        "bb_position": 0.59,
+        "reason": "Neutral"
+      },
+      "momentum": {
+        "score": -0.142,
+        "adx": 22.9,
+        "ema_fast": 624.48,
+        "ema_slow": 629.82,
+        "reason": "Downtrend (EMA spread 0.8%) | Weak trend (ADX 23)"
+      },
+      "news_sentiment": {
+        "score": 0,
+        "reason": "No positive news sentiment",
+        "sentiment": 0.0
+      },
+      "volume_flow": {
+        "score": 1.0,
+        "vpt_slope": 1.1078,
+        "vol_ratio": 0.68,
+        "reason": "VPT rising (accumulation, slope 1.108)"
       }
     }
   }

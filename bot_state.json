@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3327,
+  "run_count": 3328,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2774,6 +2774,16 @@
       "price": 700.85,
       "is_crypto": false,
       "score": 0.237
+    },
+    {
+      "time": "2027-01-02 04:38 GMT",
+      "action": "SELL",
+      "symbol": "AVAXUSD",
+      "amount": 1211.11,
+      "price": 5.294,
+      "is_crypto": true,
+      "pnl": -168.91,
+      "reason": "HARD STOP -12.2%"
     }
   ],
   "open_pairs": {},
@@ -2781,7 +2791,6 @@
     "PG": 176.82,
     "MA": 684.56,
     "V": 447.07,
-    "AVAXUSD": 6.1424,
     "LINKUSD": 8.08,
     "JNJ": 259.535,
     "MSFT": 462.06,
@@ -2832,7 +2841,9 @@
       2.060072054248224
     ]
   },
-  "sell_cooldowns": {},
+  "sell_cooldowns": {
+    "AVAXUSD": 1798864686.480611
+  },
   "last_full_scan_date": "2026-12-31",
   "position_strategies": {
     "V": {

@@ -101374,3 +101374,35 @@
 2027-01-02 01:42:32 | INFO     | Crypto: max positions reached (5) — skipping buys
 2027-01-02 01:42:32 | INFO     | State saved (run #3325)
 2027-01-02 01:42:32 | INFO     | Cycle complete.
+2027-01-02 01:50:28 | INFO     | =======================================================
+2027-01-02 01:50:28 | INFO     |   TRADING BOT — Single Cycle
+2027-01-02 01:50:28 | INFO     |   2027-01-02 01:50:28 UTC
+2027-01-02 01:50:28 | INFO     |   Mode: PAPER
+2027-01-02 01:50:28 | INFO     | =======================================================
+2027-01-02 01:50:28 | INFO     | State loaded: peak=$101,273.36, run #3325, trades=291
+2027-01-02 01:50:28 | INFO     | Connected to Alpaca (PAPER trading)
+2027-01-02 01:50:28 | INFO     | Account mode verified: PAPER | Equity: $92,607.32
+2027-01-02 01:50:29 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2027-01-02 01:50:31 | INFO     | Processed Telegram commands
+2027-01-02 01:50:31 | INFO     | Market closed — skipping stock/pairs cycle (crypto will still run)
+2027-01-02 01:50:31 | INFO     | Portfolio: $92,607.32 | Cash: $28,925.61
+2027-01-02 01:50:31 | INFO     | 
+=======================================================
+2027-01-02 01:50:31 | INFO     |   CRYPTO TRADING CYCLE
+2027-01-02 01:50:31 | INFO     | =======================================================
+2027-01-02 01:50:32 | INFO     | Crypto: 5 positions | $6,647.60 invested (7.2% of portfolio)
+2027-01-02 01:50:32 | INFO     | --- Crypto Phase 1: Checking exits ---
+2027-01-02 01:50:32 | ERROR    | Non-retryable error: {"message":"invalid symbol: AVAXUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2027-01-02 01:50:32 | ERROR    | Non-retryable error: {"message":"invalid symbol: BATUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2027-01-02 01:50:32 | ERROR    | Non-retryable error: {"message":"invalid symbol: LINKUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2027-01-02 01:50:32 | ERROR    | Non-retryable error: {"message":"invalid symbol: SOLUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2027-01-02 01:50:32 | ERROR    | Non-retryable error: {"message":"invalid symbol: XRPUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2027-01-02 01:50:32 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2027-01-02 01:50:32 | INFO     | Crypto: max positions reached (5) — skipping buys
+2027-01-02 01:50:32 | INFO     | State saved (run #3326)
+2027-01-02 01:50:32 | INFO     | Cycle complete.

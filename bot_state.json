@@ -18,7 +18,7 @@
     "INTC"
   ],
   "last_summary_date": null,
-  "run_count": 3329,
+  "run_count": 3330,
   "trade_log": [
     {
       "time": "2026-04-06 01:00 BST",
@@ -2794,6 +2794,16 @@
       "is_crypto": true,
       "pnl": -43.32,
       "reason": "TRAILING STOP: price fell 12% from peak $8.08 (peak gain was +10.3%)"
+    },
+    {
+      "time": "2027-01-02 17:50 GMT",
+      "action": "SELL",
+      "symbol": "BATUSD",
+      "amount": 1258.49,
+      "price": 0.058214,
+      "is_crypto": true,
+      "pnl": -105.97,
+      "reason": "TRAILING STOP: price fell 12% from peak $0.07 (peak gain was +12.7%)"
     }
   ],
   "open_pairs": {},
@@ -2805,7 +2815,6 @@
     "MSFT": 462.06,
     "HD": 333.95,
     "MCD": 289.685,
-    "BATUSD": 0.071115,
     "AAPL": 344.15,
     "XRPUSD": 0.8306,
     "SOLUSD": 62.2802
@@ -2852,7 +2861,8 @@
   },
   "sell_cooldowns": {
     "AVAXUSD": 1798864686.480611,
-    "LINKUSD": 1798890374.4370337
+    "LINKUSD": 1798890374.4370337,
+    "BATUSD": 1798912228.145538
   },
   "last_full_scan_date": "2026-12-31",
   "position_strategies": {

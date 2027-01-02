@@ -101506,3 +101506,34 @@
 2027-01-02 11:46:16 | INFO     | Crypto cycle complete. Positions: 3, Invested: $4,082.17
 2027-01-02 11:46:16 | INFO     | State saved (run #3329)
 2027-01-02 11:46:16 | INFO     | Cycle complete.
+2027-01-02 17:50:25 | INFO     | =======================================================
+2027-01-02 17:50:25 | INFO     |   TRADING BOT — Single Cycle
+2027-01-02 17:50:25 | INFO     |   2027-01-02 17:50:25 UTC
+2027-01-02 17:50:25 | INFO     |   Mode: PAPER
+2027-01-02 17:50:25 | INFO     | =======================================================
+2027-01-02 17:50:25 | INFO     | State loaded: peak=$101,273.36, run #3329, trades=293
+2027-01-02 17:50:25 | INFO     | Connected to Alpaca (PAPER trading)
+2027-01-02 17:50:25 | INFO     | Account mode verified: PAPER | Equity: $92,312.20
+2027-01-02 17:50:25 | INFO     | Telegram command menu registered successfully (/backtest and others active)
+2027-01-02 17:50:28 | INFO     | Processed Telegram commands
+2027-01-02 17:50:28 | INFO     | Market closed — skipping stock/pairs cycle (crypto will still run)
+2027-01-02 17:50:28 | INFO     | Portfolio: $92,312.20 | Cash: $31,449.91
+2027-01-02 17:50:28 | INFO     | 
+=======================================================
+2027-01-02 17:50:28 | INFO     |   CRYPTO TRADING CYCLE
+2027-01-02 17:50:28 | INFO     | =======================================================
+2027-01-02 17:50:28 | INFO     | Crypto: 3 positions | $3,828.18 invested (4.1% of portfolio)
+2027-01-02 17:50:28 | INFO     | --- Crypto Phase 1: Checking exits ---
+2027-01-02 17:50:28 | INFO     | CRYPTO EXIT: BATUSD — TRAILING STOP: price fell 12% from peak $0.07 (peak gain was +12.7%)
+2027-01-02 17:50:28 | INFO     | CLOSED CRYPTO POSITION: BATUSD
+2027-01-02 17:50:28 | ERROR    | Non-retryable error: {"message":"invalid symbol: SOLUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2027-01-02 17:50:28 | ERROR    | Non-retryable error: {"message":"invalid symbol: XRPUSD does not match ^[A-Z]+x?/[A-Z]+$"}
+
+2027-01-02 17:50:28 | INFO     | --- Crypto Phase 2: Scanning for crypto opportunities ---
+2027-01-02 17:50:29 | INFO     | News scan: 59 articles, 0 stocks with sentiment
+2027-01-02 17:50:29 | INFO     | No crypto buy signals this cycle
+2027-01-02 17:50:29 | INFO     | --- Crypto Phase 3: Executing crypto trades ---
+2027-01-02 17:50:29 | INFO     | Crypto cycle complete. Positions: 2, Invested: $2,569.69
+2027-01-02 17:50:29 | INFO     | State saved (run #3330)
+2027-01-02 17:50:29 | INFO     | Cycle complete.
